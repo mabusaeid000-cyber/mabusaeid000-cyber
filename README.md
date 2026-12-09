@@ -74,20 +74,17 @@ const saeid = {
 
 ---
 
-## GitHub Stats & Trophies
+## GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mabusaeid000-cyber&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0b14&title_color=ff3d6e&icon_color=7c5cff&text_color=f3f3fb&rank_icon=github" height="170" alt="GitHub stats" />
+<a href="https://gitshine.com/stats/mabusaeid000-cyber">
+  <img src="https://gitshine.com/card/mabusaeid000-cyber" width="100%" alt="GitHub stats card" />
+</a>
+
+<br/>
+
 <img src="https://streak-stats.demolab.com?user=mabusaeid000-cyber&theme=tokyonight&hide_border=true&background=0B0B14&ring=FF3D6E&fire=FF3D6E&currStreakLabel=7C5CFF" height="170" alt="GitHub streak" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=mabusaeid000-cyber&theme=radical&no-frame=true&margin-w=15&row=1" alt="GitHub trophies" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mabusaeid000-cyber&theme=tokyo-night&area=true&hide_border=true&bg_color=0b0b14&color=7c5cff&line=ff3d6e&point=ffffff" width="100%" alt="Contribution activity graph" />
 
 </div>
 
