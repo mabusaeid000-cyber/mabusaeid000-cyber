@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,28&height=220&section=header&text=Saeid%20Alpha&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Telegram%20Bot%20Developer%20%7C%20AI%20Automation&descAlignY=58&descSize=18" width="100%" alt="Saeid Alpha" />
+<img src="./assets/hero-banner.svg" width="100%" alt="Saeid Alpha - animated developer banner" />
 
 <a href="https://github.com/mabusaeid000-cyber">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7C5CFF&center=true&vCenter=true&width=700&lines=Web+Developer+from+Bangladesh;Telegram+Bot+Developer;AI+Automation+Builder;IPTV+%26+Streaming+Developer;Free+Fire+%26+PUBG+Esports+Creator" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=FF3D6E&center=true&vCenter=true&width=760&lines=Hi%2C+I%27m+Saeid+Alpha;Web+Developer+from+Bangladesh;Telegram+Bot+Developer;AI+Automation+Builder;IPTV+%26+Streaming+Developer;Free+Fire+%26+PUBG+Esports+Creator" alt="Animated typing intro" />
 </a>
 
 <br/>
@@ -19,13 +19,14 @@
 
 ## About Me
 
-I build **production-ready web apps, Telegram bots, and AI automation** from Dhaka, Bangladesh. My work focuses on fast, mobile-first products with clean design and powerful admin control — no build step, just deploy and go.
+I build **production-ready web apps, Telegram bots, and AI automation** from Dhaka, Bangladesh. My work focuses on fast, mobile-first products with premium design and powerful admin control — deploy it, control everything from the admin panel, and let automation do the daily work.
 
-- Building **Saeid IPTV** — a live TV and movie streaming platform with a match center, admin panel, and daily auto-updates
-- Building **FreeFireBio** — Free Fire bio codes, stylish name styles, and colour codes with daily content refresh
-- Creating **Telegram bots** with AI replies, group management, and multi-tools
-- Exploring **AI image/video generation**, esports branding, and browser-based tools
-- Always learning: automation, APIs, and premium UI design
+| Currently Building | Focus Areas |
+|---|---|
+| **Saeid IPTV** — live TV, movies, Match Center | Web Apps & Admin Panels |
+| **FreeFireBio** — bio codes & name styles, refreshed daily | Telegram Bots & AI Replies |
+| **PULSE LIVE** — global TV + movies platform | IPTV / HLS Streaming |
+| **Riya Chat Bot** — AI chat with multi-provider failover | AI Image / Video & Esports Branding |
 
 ```javascript
 const saeid = {
@@ -43,7 +44,7 @@ const saeid = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,firebase,github,git,vscode,cloudflare&theme=dark&perline=9" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,firebase,github,git,vscode,cloudflare&theme=dark&perline=9" alt="Tech stack icons" />
 
 <br/><br/>
 
@@ -66,23 +67,39 @@ const saeid = {
 |---|---|---|
 | **Saeid IPTV** | Live TV channels, movies, and a cricket/football Match Center with a full admin panel and daily auto-updates | [saeidiptv.pages.dev](https://saeidiptv.pages.dev/) |
 | **FreeFireBio** | 600+ Free Fire bio codes, 1,700+ stylish name styles, and colour codes — refreshed daily | [freefirebio.pages.dev](https://freefirebio.pages.dev/) |
-| **PULSE LIVE** | Global TV discovery platform powered by the iptv-org directory, with movies, favorites, and an animated developer poster | Admin-controlled |
+| **PULSE LIVE** | Global TV discovery platform with movies, favorites, animated developer poster, and admin-controlled ads | Admin-controlled |
 | **Riya Chat Bot** | AI Telegram chat bot with smart replies, stickers, group moderation, and multi-provider AI failover | Telegram |
 | **ShortsMaker BD** | Browser-based tool that turns long videos into 9:16 Shorts/Reels with subtitles and thumbnails | Web tool |
 | **Telegram Multi-Tool Bot** | AI auto-reply plus group welcome, anti-link, anti-flood, ban/mute/warn, and utility tools | Telegram |
 
 ---
 
-## GitHub Stats
+## GitHub Stats & Trophies
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=mabusaeid000-cyber&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0b14&title_color=ff3d6e&icon_color=7c5cff&text_color=f3f3fb&rank_icon=github" height="170" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=mabusaeid000-cyber&theme=tokyonight&hide_border=true&background=0B0B14&ring=FF3D6E&fire=FF3D6E&currStreakLabel=7C5CFF" height="170" alt="GitHub streak" />
 
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=mabusaeid000-cyber&theme=radical&no-frame=true&margin-w=15&row=1" alt="GitHub trophies" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mabusaeid000-cyber&theme=tokyo-night&area=true&hide_border=true&bg_color=0b0b14&color=7c5cff&line=ff3d6e&point=ffffff" width="100%" alt="Contribution activity graph" />
+
 </div>
 
 ---
+
+## 3D Contribution Calendar
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution calendar" />
+
+</div>
 
 ## Contribution Snake
 
@@ -121,4 +138,4 @@ const saeid = {
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,28&height=120&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,28&height=120&section=footer" width="100%" alt="Animated footer" />
